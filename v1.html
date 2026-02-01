@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grocery delivery app</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+        }
+
+        .hero {
+            position: relative;
+            height: 100vh;
+            background:
+            linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.65)),
+            url("https://images.unsplash.com/photo-1542838132-92c53300491e") center/cover no-repeat;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .content {
+            max-width: 600px;
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: lowercase;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .store-btn {
+            background: black;
+            color: white;
+            padding: 12px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .store-btn img {
+            height: 24px;
+        }
+
+        .scroll {
+            position: absolute;
+            bottom: 20px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="content">
+            <div class="logo">GROZEE</div>
+            <style>
+                .logo{
+                    text-transform: uppercase;
+                }
+            </style>
+
+            <h1>Your<br>Grocery delivery partner</h1>
+
+            <p>
+                Experience fast & easy online Purchase<br>
+                on the GROZEE App
+            </p>
+
+            <div class="buttons">
+                <a href="https://play.google.com/store/apps/details?id=com.ftechiz.grozee"
+                   target="_blank"
+                   class="store-btn">
+            
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                         alt="Get it on Google Play">
+                </a>
+            </div>
+            
+        </div>
+        
+    </section>
+
+</body>
+</html>
+    
